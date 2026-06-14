@@ -1,0 +1,1 @@
+# YOLOv11m-Industrial-Clamp-Detection-
